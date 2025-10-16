@@ -1,0 +1,11 @@
+#contenedor_juego {
+  margin: 0;
+  height: calc(100svh - var(--alto-nav, 72px));
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--var-gap-s);
+  background-color: var(--var-color-background-color);
+}
